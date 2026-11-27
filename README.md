@@ -1,11 +1,17 @@
 # Mediroza General Hospital — Black-Box Penetration Test
 
 **Program:** NetworkWalks Cybersecurity & Ethical Hacking Internship — Week 4 Project
+
 **Pentester:** Adebayo Ibrahim Ayomide (Batch B084-Networkwalks)
+
 **Target:** [medirozahospital.com](https://medirozahospital.com)
+
 **Engagement type:** Black-box penetration test
+
 **Date:** 27 November 2026
+
 **Status:** ✅ Completed — all milestones achieved
+
 
 > ⚠️ **Scope & authorization**: This engagement was performed under written authorization from the client as part of a structured training program, strictly limited to the stated target domain. No social engineering or denial-of-service testing was performed. This repository documents the methodology and findings for portfolio/educational purposes only — do not apply these techniques to any system without explicit written permission.
 
