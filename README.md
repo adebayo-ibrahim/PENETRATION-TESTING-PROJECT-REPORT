@@ -1,6 +1,6 @@
 # Mediroza General Hospital — Black-Box Penetration Test
 
-**Program:** NetworkWalks Cybersecurity & Ethical Hacking Internship — Week 4 Project
+**Program:** NetworkWalks Penetration Testing Project — Week 4 Project
 
 **Pentester:** Adebayo Ibrahim Ayomide (Batch B084-Networkwalks)
 
